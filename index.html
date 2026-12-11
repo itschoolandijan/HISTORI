@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HISTORY WORLD — Tarix olamiga sayohat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo"><span>H</span> HISTORY WORLD</a>
+    <nav>
+      <a href="#civilizations" data-i18n="nav1">Sivilizatsiyalar</a>
+      <a href="#cities" data-i18n="nav2">Shaharlar</a>
+      <a href="#wars" data-i18n="nav3">Urushlar</a>
+      <a href="#figures" data-i18n="nav4">Shaxslar</a>
+    </nav>
+    <div class="header-actions">
+      <select id="language" aria-label="Language">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeBtn" class="icon-btn" aria-label="Change theme">☀️</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroTag">⏳ O‘TMISH SIRLARINI KASHF ETING</span>
+        <h1>HISTORY<br><span>WORLD</span></h1>
+        <p data-i18n="heroText">Ming yillik tarix, buyuk sivilizatsiyalar va insoniyatning unutilmas hikoyalari bir joyda.</p>
+        <a href="#civilizations" class="primary-btn" data-i18n="explore">Sayohatni boshlash ↗</a>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-overlay"></div>
+        <div class="hero-caption">
+          <span>01 / 05</span>
+          <h3>THE ANCIENT WORLD</h3>
+          <p>History is our greatest teacher.</p>
+        </div>
+      </div>
+      <div class="hero-bottom">PAST · PRESENT · FUTURE</div>
+    </section>
+
+    <section class="stats">
+      <div><strong>5,000+</strong><span data-i18n="stat1">Yillik tarix</span></div>
+      <div><strong>30+</strong><span data-i18n="stat2">Buyuk sivilizatsiya</span></div>
+      <div><strong>100+</strong><span data-i18n="stat3">Tarixiy shahar</span></div>
+      <div><strong>1,000+</strong><span data-i18n="stat4">Tarixiy voqea</span></div>
+    </section>
+
+    <section class="section" id="civilizations">
+      <div class="section-heading">
+        <div><span class="eyebrow">01 — EXPLORE HISTORY</span><h2 data-i18n="civilTitle">Buyuk sivilizatsiyalar</h2></div>
+        <p data-i18n="civilDesc">Insoniyat tarixini o‘zgartirgan buyuk davlatlar bilan tanishing.</p>
+      </div>
+      <div class="filter-row">
+        <input id="searchInput" type="search" placeholder="🔎 Sivilizatsiyani qidirish...">
+        <select id="eraFilter">
+          <option value="all" data-i18n="allEras">Barcha davrlar</option>
+          <option value="ancient" data-i18n="ancient">Qadimgi davr</option>
+          <option value="medieval" data-i18n="medieval">O‘rta asrlar</option>
+          <option value="modern" data-i18n="modern">Yangi davr</option>
+        </select>
+      </div>
+      <div class="card-grid" id="civilizationGrid"></div>
+    </section>
+
+    <section class="feature-section" id="cities">
+      <div class="feature-image"></div>
+      <div class="feature-content">
+        <span class="eyebrow">02 — HISTORICAL PLACES</span>
+        <h2 data-i18n="cityTitle">Tarix nafas olgan shaharlar</h2>
+        <p data-i18n="cityDesc">Qadimiy ko‘chalar, ulug‘vor me’morchilik va asrlar davomida saqlanib qolgan madaniyatlar.</p>
+        <div class="city-list" id="cityList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="wars">
+      <div class="section-heading">
+        <div><span class="eyebrow">03 — WORLD EVENTS</span><h2 data-i18n="warsTitle">Tarixiy urushlar va voqealar</h2></div>
+        <p data-i18n="warsDesc">Tarix yo‘nalishini o‘zgartirgan muhim voqealar haqida o‘rganing.</p>
+      </div>
+      <div class="event-grid" id="warGrid"></div>
+    </section>
+
+    <section class="timeline-section">
+      <span class="eyebrow">04 — TIMELINE</span>
+      <h2 data-i18n="timelineTitle">Vaqt bo‘ylab sayohat</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="section" id="figures">
+      <div class="section-heading">
+        <div><span class="eyebrow">05 — GREAT PERSONALITIES</span><h2 data-i18n="figuresTitle">Tarixni yaratgan insonlar</h2></div>
+        <p data-i18n="figuresDesc">Ilm-fan, davlat boshqaruvi va madaniyat rivojiga hissa qo‘shgan buyuk shaxslar.</p>
+      </div>
+      <div class="people-grid" id="peopleGrid"></div>
+    </section>
+
+    <section class="quote-section">
+      <span>“</span>
+      <h2 data-i18n="quote">Tarixni bilmagan xalq kelajagini qura olmaydi.</h2>
+      <p>HISTORY WORLD</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo"><span>H</span> HISTORY WORLD</a>
+    <p>© 2026 HISTORY WORLD. <span data-i18n="footer">Tarixni o‘rganing, kelajakni anglang.</span></p>
+    <a href="#">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-content">
+        <span class="eyebrow" id="modalEra"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
